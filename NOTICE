@@ -1,0 +1,25 @@
+tether-scaling-grid-lean
+Copyright (c) 2026 Benjamin Stanley Frohman
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+Author: Benjamin Stanley Frohman (ORCID: https://orcid.org/0009-0006-7068-3718)
+Affiliation: Independent Researcher, Texas, United States
+Repository: https://github.com/BenFrohman/tether-scaling-grid-lean
+
+Dataset: data/tether_scaling_grid.json (light_results.json from light_tether_test.py),
+SHA-256 7db3944c701a94f3bfe49eabaa41cfb4e2f09a1e22d7a134fc4175ce64be82de.
+
+Prepared with AI assistance from Grok. Benjamin Stanley Frohman is the sole author.
+
+If you use this work, please cite the repository and its exact commit.

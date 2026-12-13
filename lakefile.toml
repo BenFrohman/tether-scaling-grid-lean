@@ -1,0 +1,6 @@
+name = "tether-scaling-grid-lean"
+version = "0.1.0"
+defaultTargets = ["TetherScalingGrid"]
+
+[[lean_lib]]
+name = "TetherScalingGrid"
