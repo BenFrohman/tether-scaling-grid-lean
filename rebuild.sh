@@ -10,10 +10,11 @@ if grep -E "warning|error" "$out/lake-build.log"; then echo "[FAIL] build log ha
 sha256sum -c data/tether_scaling_grid.sha256
 python3 scripts/check_json_table.py
 bash scripts/check_banned.sh
-for m in TetherScalingGrid.Data TetherScalingGrid.Theorems TetherScalingGrid; do lake env leanchecker "$m"; echo "[OK] leanchecker replayed $m"; done
+for m in TetherScalingGrid.Data TetherScalingGrid.Theorems TetherScalingGrid.Semantics TetherScalingGrid; do lake env leanchecker "$m"; echo "[OK] leanchecker replayed $m"; done
 lake env lean VerifyAxioms.lean | tee "$out/verify-axioms.log"
 lake env lean PrintAxioms.lean | tee "$out/print-axioms.log"
 python3 scripts/check_print_axioms.py VerifyAxioms.lean "$out/verify-axioms.log" "$out/print-axioms.log"
 python3 scripts/lean_header.py --check .
+bash scripts/verify-lock.sh
 sha256sum lake-manifest.json
 echo "[PASS] all local checks"

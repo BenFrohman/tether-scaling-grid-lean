@@ -69,11 +69,11 @@ jobs:
             tagline=$(git ls-remote --tags https://github.com/leanprover/lean4checker "refs/tags/$tag" || true)
             if [ -n "$tagline" ]; then echo "$tagline"; else echo "(no standalone lean4checker tag $tag exists; using the leanchecker binary shipped inside the pinned toolchain, which is built from the same Lean commit)"; fi
             echo "leanchecker: $(lake env which leanchecker)"
-            for m in TetherScalingGrid.Data TetherScalingGrid.Theorems TetherScalingGrid; do
+            for m in TetherScalingGrid.Data TetherScalingGrid.Theorems TetherScalingGrid.Semantics TetherScalingGrid; do
               lake env leanchecker "$m"
               echo "[OK] leanchecker replayed $m"
             done
-            echo "[PASS] leanchecker kernel replay: 3 modules"
+            echo "[PASS] leanchecker kernel replay: 4 modules"
           } 2>&1 | tee ci-bundle/leanchecker.log
 
       - name: Verify axioms (VerifyAxioms.lean)

@@ -45,6 +45,10 @@ def targetTheorems : List Name :=
 def corollaryTheorems : List Name :=
   [`TetherScalingGrid.scaling_sign_flip]
 
+/-- The Truth Gate correspondence theorem (`Semantics.lean`). -/
+def correspondenceTheorems : List Name :=
+  [`TetherScalingGrid.intended_correspondence]
+
 /-- A name is a user-facing theorem or definition of this package. -/
 def isPackageDecl (env : Environment) (n : Name) : Bool :=
   (`TetherScalingGrid).isPrefixOf n && !n.isInternal && !n.isInternalDetail &&
@@ -55,7 +59,7 @@ def isPackageDecl (env : Environment) (n : Name) : Bool :=
 
 elab "#verify_axioms" : command => do
   let env ← getEnv
-  let explicit := targetTheorems ++ corollaryTheorems
+  let explicit := targetTheorems ++ corollaryTheorems ++ correspondenceTheorems
   let mut failed : Nat := 0
   -- 1. every explicit target must exist, be a theorem, and use only allowed axioms
   for n in explicit do

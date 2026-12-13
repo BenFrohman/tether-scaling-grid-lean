@@ -12,3 +12,4 @@ Frohman is the sole author. Grok is not an author.
 
 import TetherScalingGrid.Data
 import TetherScalingGrid.Theorems
+import TetherScalingGrid.Semantics

@@ -6,7 +6,7 @@ Authors: Benjamin Stanley Frohman
 
 Independent double-check of `VerifyAxioms.lean`: the built-in `#print axioms` command is
 run explicitly on each explicit target of `VerifyAxioms.lean` (the 19 target theorems and the
-corollary `scaling_sign_flip`). `scripts/check_print_axioms.py` compares the two outputs.
+corollary `scaling_sign_flip` and `intended_correspondence`). `scripts/check_print_axioms.py` compares the two outputs.
 Run: lake env lean PrintAxioms.lean
 
 Prepared with AI assistance from Grok (a writing and checking aid). Benjamin Stanley
@@ -35,3 +35,4 @@ import TetherScalingGrid
 #print axioms TetherScalingGrid.var_sq_ol_increases_at_96_13
 #print axioms TetherScalingGrid.var_sq_ol_decreases_elsewhere
 #print axioms TetherScalingGrid.scaling_sign_flip
+#print axioms TetherScalingGrid.intended_correspondence

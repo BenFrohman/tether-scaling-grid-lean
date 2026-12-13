@@ -1,0 +1,22 @@
+{
+  "description": "Truth Gate semantics lock for TetherScalingGrid/Semantics.lean (see TRUTH_GATE.md). formal_claim / paper_claim hashes are sha256 of the text between the LOCK-BEGIN / LOCK-END markers, trailing whitespace stripped.",
+  "repository": "BenFrohman/tether-scaling-grid-lean",
+  "base_commit": "4d4d1665dcfadfcced96352e57a6c8fc5c4b951f",
+  "commit": null,
+  "commit_note": "A file cannot contain its own commit hash. base_commit is the main commit this lock was written on; the locked commit is the head of the pull request / its merge commit, recorded in the CI kernel-certificate.txt.",
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "formal_claim_sha256": "5652921bfc68b7d79dd0505ace4e6bb16adba90fb8469134dd58444fc692a814",
+  "paper_claim_sha256": "4576a438d81113444de901e7c263305ab49957e707908cec7896ef379dadb02c",
+  "source": {
+    "path": "README.md",
+    "sha256": "7ea3c44dbdb4298a5ebebe82dcd13d054ba59a013630b071f63b4c7cc514155d",
+    "sections": [
+      "The certified theorems",
+      "What is and is not proved"
+    ],
+    "note": "No separate preprint draft existed on the box; the repository README is the source of the quoted English claim."
+  },
+  "correspondence_theorem": "TetherScalingGrid.intended_correspondence",
+  "approver": null,
+  "status": "AWAITING_AUTHOR_APPROVAL"
+}
