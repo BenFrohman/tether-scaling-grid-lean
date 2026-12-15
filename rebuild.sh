@@ -15,6 +15,6 @@ lake env lean VerifyAxioms.lean | tee "$out/verify-axioms.log"
 lake env lean PrintAxioms.lean | tee "$out/print-axioms.log"
 python3 scripts/check_print_axioms.py VerifyAxioms.lean "$out/verify-axioms.log" "$out/print-axioms.log"
 python3 scripts/lean_header.py --check .
-bash scripts/verify-lock.sh
+bash scripts/verify-lock.sh --require-approval
 sha256sum lake-manifest.json
 echo "[PASS] all local checks"

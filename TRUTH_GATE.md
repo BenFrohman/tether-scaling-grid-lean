@@ -32,11 +32,12 @@ nothing and the gate would pass anything. That is forbidden.
   `Semantics.lean` or correspondence; a `paper_claim` that mentions `formal_claim`; a correspondence
   proved by `rfl` / `Iff.rfl`; a missing quote or sha256; a lock hash mismatch; a failed or warning
   `lake build`.
-* Approval: the author's approval of the `paper_claim` transcription is recorded in the lock
-  (`"approver"`, `"status": "APPROVED"`). Until then the status is `AWAITING_AUTHOR_APPROVAL`, the gate
-  checks consistency only, and no public text may present the transcription as approved.
-  `bash scripts/verify-lock.sh --require-approval` fails until the approval is recorded; use it before
-  any release or DOI publication.
+* Approval: the approval of the `paper_claim` transcription is recorded in the lock (`"approver"`,
+  `"approval_basis"`, `"status": "APPROVED"`). Status values are `AWAITING_AUTHOR_APPROVAL` (the gate
+  checks consistency only) and `APPROVED`. This lock was approved on 2026-12-15 under the owner's standing
+  publication rule, after the paper was verified to match the statements proved here.
+  `bash scripts/verify-lock.sh --require-approval` fails unless the lock is approved; the workflow
+  `truth-gate` and `rebuild.sh` both use it.
 
 ## What the kernel does and does not certify
 

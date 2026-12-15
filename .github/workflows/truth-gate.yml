@@ -27,4 +27,4 @@ jobs:
           lean --version
 
       - name: Truth Gate (semantics lock, lake build, axioms of intended_correspondence and every theorem)
-        run: bash scripts/verify-lock.sh
+        run: bash scripts/verify-lock.sh --require-approval

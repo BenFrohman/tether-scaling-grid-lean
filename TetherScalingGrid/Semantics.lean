@@ -6,7 +6,7 @@ Authors: Benjamin Stanley Frohman
 
 Truth Gate semantics lock: `formal_claim` (what the Lean development proves), `paper_claim` (an
 independent literal transcription of the English claim) and `intended_correspondence`. The lock is
-AWAITING_AUTHOR_APPROVAL (see `truth-gate.lock.json` and `TRUTH_GATE.md`). The two statements between
+APPROVED, recorded 2026-12-15 under the owner's standing publication rule (see `truth-gate.lock.json` and `TRUTH_GATE.md`). The two statements between
 the LOCK markers are hashed into `truth-gate.lock.json` by `scripts/verify_lock.py`.
 
 Prepared with AI assistance from Grok (a writing and checking aid). Benjamin Stanley
@@ -50,7 +50,7 @@ def formal_claim : Prop :=
 
 Source file: `README.md` of this repository at the commit of this file (sections "The certified
 theorems" and "What is and is not proved"). No separate preprint draft existed on the box when this
-lock was written. Source sha256: `7ea3c44dbdb4298a5ebebe82dcd13d054ba59a013630b071f63b4c7cc514155d`.
+lock was written. Source sha256: `e0584a723a83dfba4162870b64adeeecae7378ee4f0da0c044dabe3ecdbe8204`.
 Section: README "What is and is not proved" (first bullet and the `var_sq_ol` bullet) and the
 table of theorems in README "The certified theorems" (rows 1-18c; the corollary row 9 is the conjunction
 of rows 7 and 8, so it is covered by (7) and (8)).

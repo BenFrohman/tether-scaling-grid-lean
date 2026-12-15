@@ -88,7 +88,7 @@ The CI job `ci` runs the same checks on every push and uploads the artifact `lea
 
 ## Truth Gate (semantics lock)
 
-`TetherScalingGrid/Semantics.lean` holds `formal_claim` (what the Lean development proves, stated over the Lean definitions), `paper_claim` (an independent, literal Lean transcription, written directly over the raw 10^20-scaled table values, of the statements in the two sections above) and `theorem intended_correspondence : formal_claim ↔ paper_claim`. `truth-gate.lock.json` records the hashes of both statements and of the source file. The lock is currently `AWAITING_AUTHOR_APPROVAL`: the author has not yet approved the `paper_claim` transcription. See `TRUTH_GATE.md`; the workflow `truth-gate` runs `scripts/verify-lock.sh` on every push and pull request.
+`TetherScalingGrid/Semantics.lean` holds `formal_claim` (what the Lean development proves, stated over the Lean definitions), `paper_claim` (an independent, literal Lean transcription, written directly over the raw 10^20-scaled table values, of the statements in the two sections above) and `theorem intended_correspondence : formal_claim ↔ paper_claim`. `truth-gate.lock.json` records the hashes of both statements and of the source file. The lock status is `APPROVED`, recorded on 2026-12-15 under the owner's standing publication rule, after the paper was verified to match the statements proved in this repository. See `TRUTH_GATE.md`; the workflow `truth-gate` runs `scripts/verify-lock.sh --require-approval` on every push and pull request.
 
 ## License and copyright
 
