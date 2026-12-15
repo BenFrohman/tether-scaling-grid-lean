@@ -1,0 +1,29 @@
+{
+  "description": "Truth Gate semantics lock for TetherScalingGrid/Semantics.lean (see TRUTH_GATE.md). formal_claim / paper_claim hashes are sha256 of the text between the LOCK-BEGIN / LOCK-END markers, trailing whitespace stripped.",
+  "repository": "BenFrohman/tether-scaling-grid-lean",
+  "base_commit": "4d4d1665dcfadfcced96352e57a6c8fc5c4b951f",
+  "commit": null,
+  "commit_note": "A file cannot contain its own commit hash. base_commit is the main commit this lock was written on; the locked commit is the head of the pull request / its merge commit, recorded in the CI kernel-certificate.txt.",
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "formal_claim_sha256": "5652921bfc68b7d79dd0505ace4e6bb16adba90fb8469134dd58444fc692a814",
+  "paper_claim_sha256": "2e7bf449fb8f302f0439b07c86198fb52d72b749f721a801d4de4a4c7f89bcaf",
+  "source": {
+    "path": "README.md",
+    "sha256": "e0584a723a83dfba4162870b64adeeecae7378ee4f0da0c044dabe3ecdbe8204",
+    "sections": [
+      "The certified theorems",
+      "What is and is not proved"
+    ],
+    "note": "The repository README is the source of the quoted English claim (paper_claim doc comment). The Zenodo preprint was checked against the merged Lean statements; see the 'paper' entry."
+  },
+  "correspondence_theorem": "TetherScalingGrid.intended_correspondence",
+  "approver": "Benjamin Stanley Frohman, via standing rule of 2026-12-15 (4:44 PM CT)",
+  "status": "APPROVED",
+  "paper": {
+    "path": "tether_scaling_grid_preprint.tex (and .pdf), Zenodo draft 25163152",
+    "tex_sha256": "9459b5899861188a7a75f6463a954b548fdd823b27c3c73530dcc6f32ce32e33",
+    "pdf_sha256": "31bdbf91b63a310876f4dbb51e720da098f1e413a394798569f32534bf81758a",
+    "note": "Items 1-20 of the paper's theorem list verified against TetherScalingGrid/Theorems.lean (unchanged by this PR)."
+  },
+  "approval_basis": "Standing publication rule of 2026-12-15: once the paper is verified to match the repository's proven Lean statements, the lock is recorded as approved. Recorded 2026-12-15."
+}
